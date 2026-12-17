@@ -1,0 +1,19 @@
+.navbar {
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-link {
+    margin-right: 10px;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: orange;
+}
